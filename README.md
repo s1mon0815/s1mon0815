@@ -1,10 +1,20 @@
-# Hi, I'm shx815 👋
+<img width="100%" src="banner.svg" alt="shx815 · Agent Runtime · RL Training · Evaluation">
 
-I build runtimes and evaluation tools for coding agents, and contribute fixes to RL training frameworks.
+<p align="center">
+  I build runtimes and evaluation tools for coding agents, and contribute fixes to RL training frameworks.
+</p>
 
-Two questions guide my work. **Can an agent build a real repository from a clean environment?** And when its score changes, **what changed in the run?**
+<p align="center">
+  <img width="84%" src="stack.svg" alt="Python, PyTorch, TypeScript, Node.js, Flask, Docker, Linux, Bash, Git, GitHub Actions, SQLite, VS Code">
+</p>
 
-[Agent runtime](#agent-runtime-and-evaluation) · [RL training](#rl-training) · [PR automation](#pull-request-automation) · [More projects](#more-projects)
+<p align="center">
+  <a href="#agent-runtime-and-evaluation">Runtime &amp; CompileBench</a> ·
+  <a href="#rl-training">RL training</a> ·
+  <a href="#pull-request-automation">PR automation</a> ·
+  <a href="#more-projects">More projects</a> ·
+  <a href="#github-stats">Stats</a>
+</p>
 
 ## Agent runtime and evaluation
 
@@ -48,5 +58,12 @@ I also proposed a [Windows Docker runtime](https://github.com/OpenHands/OpenHand
 - [Interview notes workflow](https://github.com/shx815/workflow_for_pre) · Turn saved videos and image posts into searchable Obsidian notes with Whisper and OCR.
 - [Order Desk](https://github.com/shx815/order-desk) · Manage orders and inventory with Flask and SQLite. Stock updates and order changes share a transaction.
 - [Realtime API Reference](https://github.com/shx815/Realtime-API-Reference) · API definitions and documentation.
+
+## GitHub stats
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shx815&amp;theme=tokyonight" alt="GitHub activity and contributions">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shx815&amp;theme=tokyonight" alt="Most used languages by repository">
+</p>
 
 [All repositories](https://github.com/shx815?tab=repositories) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3Ashx815)
