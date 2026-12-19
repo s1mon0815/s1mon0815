@@ -1,4 +1,4 @@
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 222" width="960" height="222" role="img" aria-label="shx815 — Agent Runtime, RL Training, Evaluation">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 222" width="960" height="222" role="img" aria-label="s1mon0815 — Agent Runtime, RL Training, Evaluation">
 <defs>
 <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#14172b"/><stop offset="1" stop-color="#20264a"/></linearGradient>
 <linearGradient id="line"><stop stop-color="#71e5da"/><stop offset=".52" stop-color="#70a5fd"/><stop offset="1" stop-color="#bf91f3"/></linearGradient>
@@ -21,7 +21,7 @@ text{font-family:ui-monospace,Menlo,Consolas,monospace}
 <g fill="#191e37" stroke-width="3"><circle cx="602" cy="111" r="9" stroke="#71e5da"/><circle cx="891" cy="50" r="8" stroke="#bf91f3"/><circle cx="891" cy="111" r="8" stroke="#bf91f3"/><circle cx="891" cy="172" r="8" stroke="#bf91f3"/></g>
 <g font-size="16" font-weight="bold" fill="#c9d5ff" text-anchor="middle"><text x="810" y="39">RUN</text><text x="810" y="100">TRAIN</text><text x="810" y="161">EVAL</text></g>
 <text x="43" y="52" font-size="17" letter-spacing="3" fill="#71e5da">CODING AGENTS</text>
-<text x="39" y="132" font-weight="bold" font-size="78" fill="#eef3ff">shx815</text>
-<rect class="cursor" x="333" y="124" width="41" height="8" fill="#70a5fd"/>
+<text x="39" y="132" font-weight="bold" font-size="78" fill="#eef3ff">s1mon0815</text>
+<rect class="cursor" x="478" y="124" width="41" height="8" fill="#70a5fd"/>
 <text x="43" y="181" font-size="20" fill="#c5cff8">Agent Runtime · RL Training · Evaluation</text>
 </svg>
