@@ -1,11 +1,11 @@
-<img width="100%" src="banner.svg" alt="s1mon0815 · Agent Runtime · RL Training · Evaluation">
+<img width="100%" src="https://cdn.jsdelivr.net/gh/s1mon0815/s1mon0815@f10a6b49164f3dc9cd3b946ac089764dc11518a4/banner.svg" alt="s1mon0815 · Agent Runtime · RL Training · Evaluation">
 
 <p align="center">
   I build runtimes and evaluation tools for coding agents, and contribute fixes to RL training frameworks.
 </p>
 
 <p align="center">
-  <img width="84%" src="stack.svg" alt="Python, PyTorch, TypeScript, Node.js, Flask, Docker, Linux, Bash, Git, GitHub Actions, SQLite, VS Code">
+  <img width="84%" src="https://cdn.jsdelivr.net/gh/s1mon0815/s1mon0815@f10a6b49164f3dc9cd3b946ac089764dc11518a4/stack.svg" alt="Python, PyTorch, TypeScript, Node.js, Flask, Docker, Linux, Bash, Git, GitHub Actions, SQLite, VS Code">
 </p>
 
 <p align="center">
