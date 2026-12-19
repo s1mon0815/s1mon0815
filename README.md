@@ -1,0 +1,52 @@
+# Hi, I'm shx815 👋
+
+I build runtimes and evaluation tools for coding agents, and contribute fixes to RL training frameworks.
+
+Two questions guide my work. **Can an agent build a real repository from a clean environment?** And when its score changes, **what changed in the run?**
+
+[Agent runtime](#agent-runtime-and-evaluation) · [RL training](#rl-training) · [PR automation](#pull-request-automation) · [More projects](#more-projects)
+
+## Agent runtime and evaluation
+
+**[simple_openhands](https://github.com/shx815/simple_openhands)** · A lightweight Docker runtime based on OpenHands. Agents can run Bash commands, execute Python and edit files over HTTP or through `oh-run`. A persistent shell keeps the working directory and environment across calls.
+
+**[CompileBench with simple_openhands](https://github.com/shx815/compilebench_with_simple_openhands)** · I connected the runtime to [CompileBench](https://github.com/shx815/CompileBench) to see how agents handle missing dependencies and legacy toolchains. The workflow runs repeated build attempts and turns the JSON logs into a browsable report.
+
+**[BeyondLeaderboard](https://github.com/shx815/BeyondLeaderboard)** · Do two agents with similar scores solve the same problems? I matched **500 SWE-bench Verified tasks** across four published mini-SWE-agent runs to compare which tasks they solved, how many API calls they made and what each attempt cost.
+
+## RL training
+
+I follow the path from rollout generation to the policy update. These are pull requests I've submitted to upstream projects.
+
+| Stage | Proposed change |
+| :--- | :--- |
+| Rollout generation | [AReaL #1938](https://github.com/areal-project/AReaL/pull/1938) aligns rollout versions for the proximal approximation. |
+| Reward calculation | [verl #8676](https://github.com/verl-project/verl/pull/8676) preserves multiple assignments in the DAPO math scorer. [verifiers #3178](https://github.com/PrimeIntellect-ai/verifiers/pull/3178) catches extra whitespace in code-golf output. |
+| Batch filtering | [prime-rl #4522](https://github.com/PrimeIntellect-ai/prime-rl/pull/4522) renormalizes prompt weights after filtering. |
+| PPO | [OpenRLHF #1406](https://github.com/OpenRLHF/OpenRLHF/pull/1406) improves numerical stability of the k3 KL estimator near zero. [#1407](https://github.com/OpenRLHF/OpenRLHF/pull/1407) weights the importance sampling filter ratio by sample count. |
+| Metrics | [slime #2545](https://github.com/THUDM/slime/pull/2545) counts each rollout once when averaging raw rewards. |
+
+## Pull request automation
+
+I built two tools for opposite sides of a pull request.
+
+- **For maintainers** · [PRSteward](https://github.com/shx815/PRSteward) reviews a specific commit, ties findings to code evidence and can open a draft PR after verifying a patch. Maintainer feedback informs future reviews in that repository.
+- **For contributors** · [ForkRecheck](https://github.com/shx815/ForkRecheck) distinguishes failing CI from jobs waiting for approval. It can test a Pi-generated fix in an isolated Git worktree and leave a local patch for review.
+
+<details>
+<summary><strong>More upstream contributions</strong></summary>
+
+Merged documentation fixes for [Microsoft Agent Framework](https://github.com/microsoft/agent-framework/pull/10177), [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6459) and [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness/pull/4581).
+
+I also proposed a [Windows Docker runtime](https://github.com/OpenHands/OpenHands/pull/10805) and [chat code block styling](https://github.com/OpenHands/OpenHands/pull/19520) for OpenHands, and a [port conflict fix](https://github.com/coze-dev/coze-loop/pull/168) for running Coze Loop alongside Coze Studio.
+
+</details>
+
+## More projects
+
+- [CheXpert uncertainty study](https://github.com/shx815/chexpert-effusion-uncertainty) · A study of how different treatments of uncertain labels affect pleural effusion classification with a fixed model and patient split.
+- [Interview notes workflow](https://github.com/shx815/workflow_for_pre) · Turn saved videos and image posts into searchable Obsidian notes with Whisper and OCR.
+- [Order Desk](https://github.com/shx815/order-desk) · Manage orders and inventory with Flask and SQLite. Stock updates and order changes share a transaction.
+- [Realtime API Reference](https://github.com/shx815/Realtime-API-Reference) · API definitions and documentation.
+
+[All repositories](https://github.com/shx815?tab=repositories) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3Ashx815)
