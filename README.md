@@ -1,6 +1,4 @@
-<h1 align="center">Hi, I’m Haixiang</h1>
-
-<p align="center">I build tools for <strong>coding agents</strong> and contribute to <strong>reinforcement learning</strong> frameworks.</p>
+<h1 align="center">Agent Runtime · RL Training · Evaluation</h1>
 
 <p align="center">
   <img width="68%" src="https://cdn.jsdelivr.net/gh/s1mon0815/s1mon0815@f10a6b49164f3dc9cd3b946ac089764dc11518a4/stack.svg" alt="Python, PyTorch, TypeScript, Node.js, Flask, Docker, Linux, Bash, Git, GitHub Actions, SQLite and VS Code">
