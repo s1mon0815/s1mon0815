@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36">
+  <title>Review</title>
+  <rect width="36" height="36" rx="10" fill="#d4f5ee"/>
+  <g fill="none" stroke="#067862" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="16" cy="16" r="8.4"/><path d="m22 22 6 6m-16-12 2.8 2.8 5-5.3"/>
+  </g>
+</svg>

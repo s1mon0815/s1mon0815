@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36">
+  <title>Build environment</title>
+  <rect width="36" height="36" rx="10" fill="#eae6ff"/>
+  <g fill="none" stroke="#6941ca" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m18 7 9.5 5.5v11L18 29l-9.5-5.5v-11L18 7Zm0 22V18l9.5-5.5M18 18l-9.5-5.5M13.2 9.75l9.6 5.5"/>
+  </g>
+</svg>

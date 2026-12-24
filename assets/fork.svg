@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36">
+  <title>Fork</title>
+  <rect width="36" height="36" rx="10" fill="#ffeadb"/>
+  <g fill="none" stroke="#b94c12" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10.5" cy="10.5" r="2.7"/><circle cx="25.5" cy="10.5" r="2.7"/><circle cx="18" cy="26" r="2.7"/><path d="M10.5 13.5v1.3c0 5 7.5 2.6 7.5 7.2v1.1M25.5 13.5v1.3c0 5-7.5 2.6-7.5 7.2"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 96" width="800" height="96" role="img">
+  <title>Tasks solved across four mini-SWE-agent runs</title>
+  <desc>Each square is one SWE-bench Verified task. All four solved 292, one to three solved 108, and none solved 100.</desc>
+  <style>
+    text { font: 500 19px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; fill:#384656 }
+    tspan { font-weight:700 }
+    .all {fill:#127c74} .some {fill:#599fec} .none {fill:#c6d1df}
+    @media (prefers-color-scheme: dark) {
+      text {fill:#d8e1ed} .all {fill:#35c6a7} .some {fill:#709ffa} .none {fill:#606d82}
+    }
+  </style>
+  <defs>
+    <rect id="cell" x="0.8" y="0.8" width="6.4" height="6.4" rx="1.45"/>
+    <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse"><use href="#cell" fill="white"/></pattern>
+    <mask id="squares"><rect width="800" height="40" fill="url(#grid)"/></mask>
+  </defs>
+  <g mask="url(#squares)">
+    <path class="all" d="M0 0H472V16H464V40H0Z"/>
+    <path class="some" d="M472 0H640V40H464V16H472Z"/>
+    <path class="none" d="M640 0H800V40H640Z"/>
+  </g>
+  <rect class="all" x="1" y="64" width="14" height="14" rx="3"/>
+  <text x="26" y="78"><tspan>292</tspan> · all four runs</text>
+  <rect class="some" x="315" y="64" width="14" height="14" rx="3"/>
+  <text x="340" y="78"><tspan>108</tspan> · one to three</text>
+  <rect class="none" x="632" y="64" width="14" height="14" rx="3"/>
+  <text x="657" y="78"><tspan>100</tspan> · no runs</text>
+</svg>
